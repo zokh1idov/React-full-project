@@ -1,0 +1,66 @@
+.brands {
+  background: #000;
+  padding: 42px 0;
+}
+
+
+
+.brands-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brands-wrapper h3 {
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  line-height: 1;
+}
+
+/* VERSACE */
+.brands-wrapper h3:nth-child(1) {
+  font-size: 36px;
+  font-family: "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* ZARA */
+.brands-wrapper h3:nth-child(2) {
+  font-size: 38px;
+  font-family: "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+/* GUCCI */
+.brands-wrapper h3:nth-child(3) {
+  font-size: 34px;
+  font-family: "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* PRADA */
+.brands-wrapper h3:nth-child(4) {
+  font-size: 42px;
+  font-family: "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Calvin Klein */
+.brands-wrapper h3:nth-child(5) {
+  font-size: 30px;
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+}
+
+.brands-wrapper h3:hover {
+  transform: translateY(-3px);
+  opacity: 0.8;
+}
+
+

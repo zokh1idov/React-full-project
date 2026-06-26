@@ -1,0 +1,91 @@
+.style_section {
+  background-color: #f0f0f0;
+  padding: 40px 20px;
+  border-radius: 20px;
+  font-family: sans-serif;
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.style_browse {
+  background-color: #f0f0f0;
+}
+
+.style_title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 900;
+  margin-bottom: 40px;
+  letter-spacing: -0.5px;
+}
+
+.style_grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+}
+
+.style_card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 20px;
+  height: 250px;
+  overflow: hidden;
+  display: flex;
+}
+
+.card_formal {
+  grid-column: 2;
+}
+
+.card_party {
+  grid-column: 1 / span 2;
+}
+
+@media (min-width: 768px) {
+  .style_grid {
+    grid-template-columns: 1fr 1.5fr;
+  }
+  .card_party {
+    grid-column: 1 / 1.6;
+  }
+  .card_gym {
+    grid-column: 1.6 / 3;
+  }
+  
+  .style_grid {
+    grid-template-areas:
+      "casual formal"
+      "party gym";
+  }
+  .card_casual { grid-area: casual; }
+  .card_formal { grid-area: formal; }
+  .card_party { grid-area: party; }
+  .card_gym { grid-area: gym; }
+}
+
+.card_content {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+  z-index: 2;
+}
+
+.card_content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  color: #000000;
+}
+
+.card_img {
+  width: 100%;
+  height: 100%;
+}
+
+.card_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
